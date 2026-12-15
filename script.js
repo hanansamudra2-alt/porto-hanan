@@ -16,27 +16,52 @@
     }
   }
 
-  if (!reducedMotion && window.Lenis) {
+  if (!reducedMotion && window.innerWidth > 620 && window.Lenis && window.gsap && window.ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+
     const lenis = new Lenis({
-      duration: 1.15,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      duration: .85,
+      easing: (t) => 1 - Math.pow(1 - t, 3),
       smoothWheel: true,
-      touchMultiplier: 1.15
+      syncTouch: true,
+      syncTouchLerp: .08,
+      touchMultiplier: 1.35,
+      wheelMultiplier: .92
     });
-    lenis.on('scroll', () => ScrollTrigger?.update());
+
+    lenis.on('scroll', ScrollTrigger.update);
+
+    ScrollTrigger.scrollerProxy(document.documentElement, {
+      scrollTop(value) {
+        if (arguments.length) {
+          lenis.scrollTo(value, { immediate: true });
+          return value;
+        }
+        return lenis.scroll;
+      },
+      getBoundingClientRect() {
+        return { top: 0, left: 0, width: window.innerWidth, height: window.innerHeight };
+      },
+      pinType: 'transform'
+    });
+
     gsap.ticker.add((time) => lenis.raf(time * 1000));
     gsap.ticker.lagSmoothing(0);
 
     document.querySelectorAll('a[href^="#"]').forEach((link) => {
       link.addEventListener('click', (event) => {
-        const target = document.querySelector(link.getAttribute('href'));
+        const selector = link.getAttribute('href');
+        if (!selector || selector === '#') return;
+        const target = document.querySelector(selector);
         if (!target) return;
         event.preventDefault();
-        lenis.scrollTo(target, { offset: 0, duration: 1.25 });
+        lenis.scrollTo(target, { offset: 0, duration: 1.05 });
       });
     });
 
     window.portfolioLenis = lenis;
+  } else if (reducedMotion) {
+    document.documentElement.style.scrollBehavior = 'auto';
   }
 
   const updateHeader = () => {
@@ -202,4 +227,12 @@
   window.addEventListener('load', () => {
     if (window.ScrollTrigger) ScrollTrigger.refresh();
   });
+
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => {
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    }, 180);
+  }, { passive: true });
 })();
