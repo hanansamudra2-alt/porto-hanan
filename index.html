@@ -1,300 +1,286 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hanan Samudra Riyadi | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0a">
+  <meta name="description" content="Portfolio cinematic Hanan Samudra Riyadi — Creative Developer dan mahasiswa Teknik Informatika UHAMKA.">
+  <title>Hanan Samudra Riyadi — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <div class="loader-mark">H<span>S</span></div>
+    <div class="loader-line"><i></i></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><i></i></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
 
-<body>\n
-    <!-- OPENING CURTAIN -->
-    <div class="curtain" id="curtain" aria-hidden="true">
-        <div class="curtain-panel curtain-panel-left"></div>
-        <div class="curtain-panel curtain-panel-right"></div>
-    </div>
-
-    <!-- BACK BUTTON -->
-    <button class="back-button" id="backButton" type="button" aria-label="Kembali ke halaman sebelumnya">
-        <span aria-hidden="true">←</span> Kembali
-    </button>
-
-
-    <!-- NAVBAR -->
-    <nav class="navbar">
-        <a href="#home" class="logo">HANAN<span>.</span></a>
-
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">tentang</a>
-            <a href="#education">pendidikan</a>
-            <a href="#skills">kemampuan</a>
-            <a href="#projects">projek</a>
-            <a href="#contact">kontak</a>
-        </div>
+  <header class="site-header" aria-label="Header utama">
+    <a class="brand magnetic" href="#home" aria-label="Kembali ke beranda">
+      <span class="brand-symbol">H<span>S</span></span>
+      <span class="brand-name">HANAN<br><small>CREATIVE DEV.</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#about"><span>01</span> About</a>
+      <a href="#education"><span>02</span> Education</a>
+      <a href="#skills"><span>03</span> Skills</a>
+      <a href="#projects"><span>04</span> Work</a>
+      <a href="#contact"><span>05</span> Contact</a>
     </nav>
+    <a class="availability magnetic" href="#contact"><i></i> Available for work</a>
+  </header>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
+  <main>
+    <section class="hero section" id="home" data-section="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="hero-orb orb-a"></div>
+      <div class="hero-orb orb-b"></div>
+      <div class="hero-meta">
+        <span>PORTFOLIO / 2026</span>
+        <span>JAKARTA, INDONESIA</span>
+      </div>
+      <div class="hero-content">
+        <p class="hero-kicker">CREATIVE DEVELOPER <i></i> INFORMATICS STUDENT</p>
+        <h1 id="hero-title" aria-label="Hanan Samudra Riyadi">
+          <span class="name-line">HANAN</span>
+          <span class="name-line name-outline">SAMUDRA</span>
+        </h1>
+        <p class="hero-statement">Building Digital Experiences Through<br><em>Technology and Creativity.</em></p>
+      </div>
+      <div class="hero-footer">
+        <a class="scroll-cue magnetic" href="#about"><span>SCROLL TO EXPLORE</span><i></i></a>
+        <span class="hero-count">01 <i></i> 06</span>
+      </div>
+    </section>
 
-        <div class="hero-content">
-            <p class="subtitle">SELAMAT DATANG DI SITUS WEB PRIBADI SAYA</p>
+    <section class="about section" id="about" data-section="about" aria-labelledby="about-title">
+      <div class="section-meta"><span>01 / ABOUT</span><span>IDENTITY & FOCUS</span></div>
+      <div class="about-stage">
+        <div class="about-photo-wrap">
+          <div class="photo-frame">
+            <img src="foto-hanan.jpg" alt="Hanan Samudra Riyadi">
+            <div class="photo-sheen"></div>
+          </div>
+          <span class="photo-index">FIG. 01 — HANAN</span>
+          <span class="photo-cross">+</span>
+        </div>
+        <div class="about-copy">
+          <p class="section-kicker">HALO, SAYA</p>
+          <h2 id="about-title">Hanan Samudra <em>Riyadi.</em></h2>
+          <div class="about-text">
+            <p>Saat ini saya merupakan mahasiswa <strong>Teknik Informatika Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)</strong>.</p>
+            <p>Saya alumni <strong>SMK Alhadiid, jurusan Teknik Komputer dan Jaringan (TKJ)</strong>. Perjalanan tersebut membentuk ketertarikan saya pada teknologi, jaringan komputer, dan pengembangan website.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-marquee" aria-hidden="true">
+        <div>NETWORKING <i>✦</i> WEB DEVELOPMENT <i>✦</i> CREATIVE CODE <i>✦</i> NETWORKING <i>✦</i> WEB DEVELOPMENT <i>✦</i></div>
+      </div>
+    </section>
 
-            <h1>Hanan Samudra<br>
-                <span>Riyadi.</span>
-            </h1>
+    <section class="education section" id="education" data-section="education" aria-labelledby="education-title">
+      <div class="section-meta"><span>02 / EDUCATION</span><span>ACADEMIC JOURNEY</span></div>
+      <div class="education-head">
+        <p class="section-kicker">PERJALANAN BELAJAR</p>
+        <h2 id="education-title">Education <em>timeline.</em></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"><i></i></div>
+        <article class="timeline-item">
+          <div class="timeline-year">SMK</div>
+          <div class="timeline-dot"><i></i></div>
+          <div class="timeline-card">
+            <span>FOUNDATION / TKJ</span>
+            <h3>SMK Alhadiid</h3>
+            <p>Teknik Komputer dan Jaringan</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-year">NOW</div>
+          <div class="timeline-dot"><i></i></div>
+          <div class="timeline-card">
+            <span>CURRENT JOURNEY</span>
+            <h3>Universitas Muhammadiyah<br>Prof. Dr. Hamka</h3>
+            <p>Teknik Informatika</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-            <p class="hero-description">
-                Mahasiswa Teknik Informatika
-                | Penggemar Jaringan | Pengembang Web
-            </p>
+    <section class="skills section" id="skills" data-section="skills" aria-labelledby="skills-title">
+      <div class="section-meta"><span>03 / SKILLS</span><span>TOOLS & PRACTICE</span></div>
+      <div class="skills-head">
+        <p class="section-kicker">YANG SAYA KUASAI</p>
+        <h2 id="skills-title">Technology <em>& craft.</em></h2>
+      </div>
+      <div class="skill-groups">
+        <article class="skill-group">
+          <header><span>01</span><h3>Networking</h3></header>
+          <ul>
+            <li><span>MikroTik</span><i>01</i></li>
+            <li><span>Computer Networking</span><i>02</i></li>
+            <li><span>Network Configuration</span><i>03</i></li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <header><span>02</span><h3>Web Development</h3></header>
+          <ul>
+            <li><span>HTML</span><i>01</i></li>
+            <li><span>CSS</span><i>02</i></li>
+            <li><span>JavaScript</span><i>03</i></li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <header><span>03</span><h3>Programming</h3></header>
+          <ul>
+            <li><span>C++</span><i>01</i></li>
+            <li><span>Python</span><i>02</i></li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
-            <a href="#about" class="main-button">
-                Jelajahi Profil Saya ↗
+    <section class="projects section" id="projects" data-section="projects" aria-labelledby="projects-title">
+      <div class="projects-pin">
+        <div class="projects-head">
+          <div class="section-meta"><span>04 / SELECTED WORK</span><span>PROJECTS / 2025—2026</span></div>
+          <h2 id="projects-title">Selected <em>projects.</em></h2>
+        </div>
+        <div class="project-track">
+          <article class="project-card">
+            <a href="#contact" class="project-preview portfolio-preview magnetic" aria-label="Lihat Personal Portfolio Website">
+              <div class="preview-browser">
+                <header><i></i><i></i><i></i><span>hanan.portfolio</span></header>
+                <div class="portfolio-ui">
+                  <div class="portfolio-label">PORTFOLIO / 2026</div>
+                  <strong>HANAN<br><em>SAMUDRA</em></strong>
+                  <div class="portfolio-grid"><i></i><i></i><i></i><i></i></div>
+                  <span>CREATIVE DEVELOPER</span>
+                </div>
+              </div>
             </a>
-        </div>
-
-        <div class="hero-image">
-            <img src="foto-hanan.jpg" alt="Foto Hanan">
-            <div class="image-decoration"></div>
-        </div>
-
-        <div class="hero-number">01 / PORTFOLIO</div>
-
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-
-        <div class="section-heading">
-            <p class="subtitle">KENALI SAYA</p>
-            <h2>About <span>Me.</span></h2>
-        </div>
-
-        <div class="about-content">
-            <div class="about-label">
-                <span>01</span>
-                <p>PROFIL PRIBADI</p>
+            <div class="project-info">
+              <span class="project-number">01 / 03</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>Website portofolio pribadi yang menampilkan identitas, perjalanan, kemampuan, dan karya.</p>
+              <a href="#contact" class="project-link magnetic">View Project <b>↗</b></a>
             </div>
+          </article>
 
-            <div class="about-text">
-                <p>
-                    Halo, saya <strong>Hanan Samudra Riyadi</strong>,
-                    mahasiswa Teknik Informatika di Universitas
-                    Muhammadiyah Prof. Dr. Hamka (UHAMKA).
-                </p>
-
-                <p>
-                    Saya merupakan alumni SMK Alhadiid jurusan
-                    Teknik Komputer dan Jaringan (TKJ). Saya memiliki
-                    ketertarikan dalam bidang teknologi informasi,
-                    khususnya jaringan komputer, pengembangan web,
-                    dan pemrograman.
-                </p>
-
-                <p>
-                    Saya terus mengembangkan kemampuan melalui
-                    pembelajaran dan berbagai proyek teknologi.
-                </p>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- EDUCATION -->
-    <section class="section education" id="education">
-
-        <div class="section-heading">
-            <p class="subtitle">LATAR BELAKANG SAYA</p>
-            <h2>Pendidikan<span>.</span></h2>
-        </div>
-
-        <div class="timeline">
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-                    <span class="timeline-number">01</span>
-                    <h3>Universitas Muhammadiyah Prof. Dr. Hamka</h3>
-                    <p>Teknik Informatika</p>
-                    <span class="timeline-status">SEDANG MENEMPUH PENDIDIKAN</span>
+          <article class="project-card">
+            <a href="https://hanansamudra2-alt.github.io/duit/" target="_blank" rel="noopener noreferrer" class="project-preview money-preview magnetic" aria-label="Buka Money Management App HSR">
+              <div class="money-app">
+                <header><strong>HSR.</strong><span>Overview</span><i>●</i></header>
+                <div class="money-layout">
+                  <aside><i></i><i></i><i></i><i></i></aside>
+                  <div class="money-main">
+                    <small>TOTAL BALANCE</small>
+                    <strong>Rp 2.450.000</strong>
+                    <div class="money-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
                 </div>
+              </div>
+            </a>
+            <div class="project-info">
+              <span class="project-number">02 / 03</span>
+              <h3>Money Management App — HSR</h3>
+              <p>Aplikasi pengelolaan keuangan untuk mencatat dan melihat aktivitas finansial.</p>
+              <a href="https://hanansamudra2-alt.github.io/duit/" target="_blank" rel="noopener noreferrer" class="project-link magnetic">View Project <b>↗</b></a>
             </div>
+          </article>
 
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-
-                <div class="timeline-content">
-                    <span class="timeline-number">02</span>
-                    <h3>SMK Alhadiid</h3>
-                    <p>Teknik Komputer dan Jaringan (TKJ)</p>
-                    <span class="timeline-status">ALUMNI</span>
+          <article class="project-card">
+            <a href="https://hanansamudra2-alt.github.io/ti-1b/" target="_blank" rel="noopener noreferrer" class="project-preview class-preview magnetic" aria-label="Buka website Class 1B Informatika">
+              <div class="class-app">
+                <header><strong>TI—1B</strong><span>Class Website</span><i>2026</i></header>
+                <div class="class-hero">
+                  <small>INFORMATIKA / ANGKATAN</small>
+                  <strong>KELAS<br><em>1B.</em></strong>
+                  <div class="class-circles"><i></i><i></i><i></i></div>
                 </div>
+              </div>
+            </a>
+            <div class="project-info">
+              <span class="project-number">03 / 03</span>
+              <h3>Class Website — 1B Informatika</h3>
+              <p>Website kelas untuk menampilkan identitas dan informasi mahasiswa Informatika kelas 1B.</p>
+              <a href="https://hanansamudra2-alt.github.io/ti-1b/" target="_blank" rel="noopener noreferrer" class="project-link magnetic">View Project <b>↗</b></a>
             </div>
-
+          </article>
         </div>
-
+      </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section skills" id="skills">
-
-        <div class="section-heading">
-            <p class="subtitle">APA YANG BISA SAYA LAKUKAN</p>
-            <h2>Keahlian Saya<span>.</span></h2>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <span>01</span>
-                <h3>Network Engineering</h3>
-                <p>Konfigurasi dan pengelolaan jaringan komputer.</p>
-            </div>
-
-            <div class="skill-card">
-                <span>02</span>
-                <h3>MikroTik</h3>
-                <p>Mempelajari konfigurasi dan manajemen jaringan menggunakan RouterOS.</p>
-            </div>
-
-            <div class="skill-card">
-                <span>03</span>
-                <h3>Web Development</h3>
-                <p>Pengembangan website menggunakan HTML, CSS, dan JavaScript.</p>
-            </div>
-
-            <div class="skill-card">
-                <span>04</span>
-                <h3>Programming</h3>
-                <p>Dasar pemrograman dan pengembangan aplikasi.</p>
-            </div>
-
-            <div class="skill-card">
-                <span>05</span>
-                <h3>Server Administration</h3>
-                <p>Pengelolaan server dan layanan jaringan.</p>
-            </div>
-
-            <div class="skill-card">
-                <span>06</span>
-                <h3>Computer Technology</h3>
-                <p>Pemahaman perangkat keras dan teknologi komputer.</p>
-            </div>
-
-        </div>
-
+    <section class="statement section" aria-label="Filosofi">
+      <div class="statement-bg">CREATE</div>
+      <p>Teknologi adalah bahasanya.<br><em>Rasa adalah tujuannya.</em></p>
+      <span class="statement-star">✦</span>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section projects" id="projects">
-
-        <div class="section-heading">
-            <p class="subtitle">HASIL KERJA SAYA</p>
-            <h2>Proyek-proyek Pilihan<span>.</span></h2>
-        </div>
-
-        <div class="project-list">
-
-            <div class="project-card">
-                <div class="project-info">
-                    <span class="project-category">WEB DEVELOPMENT / 01</span>
-
-                    <h3>Money Management</h3>
-
-                    <p>
-                        Website pengelolaan keuangan untuk membantu
-                        pengguna mengatur pemasukan, pengeluaran,
-                        tabungan, dan perencanaan keuangan.
-                    </p>
-
-                    <a
-                        href="https://hanansamudra2-alt.github.io/duit/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-
-                        VISIT PROJECT <span>↗</span>
-                    </a>
-                </div>
-
-                <div class="project-icon">₿</div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-info">
-                    <span class="project-category">PERSONAL PROJECT / 02</span>
-
-                    <h3>Personal Portfolio</h3>
-
-                    <p>
-                        Website personal yang berisi informasi
-                        biodata, latar belakang pendidikan,
-                        kemampuan, dan hasil proyek.
-                    </p>
-
-                    <a href="#home" class="project-link">
-                        CURRENT WEBSITE <span>↗</span>
-                    </a>
-                </div>
-
-                <div class="project-icon">✦</div>
-            </div>
-
-        </div>
-
+    <section class="contact section" id="contact" data-section="contact" aria-labelledby="contact-title">
+      <div class="section-meta"><span>05 / CONTACT</span><span>LET'S START SOMETHING</span></div>
+      <div class="contact-stage">
+        <p class="section-kicker">PUNYA IDE MENARIK?</p>
+        <h2 id="contact-title">Mari membuat<br><em>sesuatu yang berarti.</em></h2>
+        <button class="contact-button magnetic" type="button" data-contact-open aria-controls="contact-modal">
+          <span>HUBUNGI SAYA</span><b>↗</b>
+        </button>
+      </div>
+      <div class="contact-footer">
+        <span>HANAN SAMUDRA RIYADI<br>CREATIVE DEVELOPER</span>
+        <a href="mailto:hanansamudra2@gmail.com">hanansamudra2@gmail.com ↗</a>
+        <span>INDONESIA / 2026</span>
+      </div>
     </section>
+  </main>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
+  <footer>
+    <a class="footer-brand magnetic" href="#home" aria-label="Kembali ke atas">HS</a>
+    <span>DESIGNED WITH CURIOSITY / © 2026</span>
+    <a class="back-top magnetic" href="#home">BACK TO TOP ↑</a>
+  </footer>
 
-        <div class="section-heading">
-            <p class="subtitle">HUBUNGI KAMI</p>
-            <h2>Mari Terhubung<span>.</span></h2>
+  <div class="contact-modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <button class="modal-backdrop" type="button" data-contact-close aria-label="Tutup kontak"></button>
+    <div class="modal-panel">
+      <button class="modal-close magnetic" type="button" data-contact-close aria-label="Tutup"><span></span><span></span></button>
+      <div class="modal-grid">
+        <div class="modal-intro">
+          <span class="modal-kicker"><i></i> LET'S BUILD SOMETHING</span>
+          <h2 id="modal-title">LET'S<br><em>CONNECT</em></h2>
+          <p>Punya ide, proyek, atau ingin berkolaborasi? Jangan ragu untuk menghubungi saya.</p>
         </div>
-
-        <p class="contact-description">
-            Terbuka untuk belajar, berbagi ide,
-            dan berkolaborasi dalam bidang teknologi.
-        </p>
-
-        <div class="contact-links">
-            <a href="mailto:hanansamudra2@gmail.com">Email ↗</a>
-            <a href="https://instagram.com/hann_yno"
-               target="_blank"
-               rel="noopener noreferrer">Instagram ↗</a>
+        <div class="contact-options">
+          <a class="contact-option" href="https://wa.me/6285766069221" target="_blank" rel="noopener noreferrer" style="--i:0">
+            <span class="contact-icon">WA</span>
+            <span class="contact-option-copy"><small>WHATSAPP / 085766069221</small><strong>Chat via WhatsApp</strong></span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-option" href="https://instagram.com/hann_yno" target="_blank" rel="noopener noreferrer" style="--i:1">
+            <span class="contact-icon">IG</span>
+            <span class="contact-option-copy"><small>INSTAGRAM / @hann_yno</small><strong>Visit Instagram</strong></span>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-option" href="mailto:hanansamudra2@gmail.com" style="--i:2">
+            <span class="contact-icon">@</span>
+            <span class="contact-option-copy"><small>EMAIL / hanansamudra2@gmail.com</small><strong>Send Email</strong></span>
+            <span class="contact-arrow">↗</span>
+          </a>
         </div>
-
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Hanan Samudra Riyadi.</p>
-        <p>Designed with purpose.</p>
-    </footer>
-
-
-    <!-- ROBOT CURSOR -->
-    <div class="robot-cursor" id="robotCursor" aria-hidden="true">
-        <svg viewBox="0 0 64 64" role="presentation">
-            <path d="M32 5v7" class="robot-antenna"/>
-            <circle cx="32" cy="5" r="3" class="robot-antenna-dot"/>
-            <rect x="12" y="15" width="40" height="34" rx="12" class="robot-head"/>
-            <rect x="18" y="23" width="28" height="15" rx="6" class="robot-face"/>
-            <circle cx="25" cy="30" r="3" class="robot-eye"/>
-            <circle cx="39" cy="30" r="3" class="robot-eye"/>
-            <path d="M26 42h12" class="robot-mouth"/>
-            <path d="M12 27H7v12h6M52 27h5v12h-6" class="robot-ear"/>
-            <path d="M22 49v6m20-6v6" class="robot-leg"/>
-            <path d="M16 56h10m12 0h10" class="robot-foot"/>
-        </svg>
+      </div>
+      <div class="modal-footer"><span>AVAILABLE FOR SELECT PROJECTS</span><span>INDONESIA / 2026</span></div>
     </div>
-
-    <script src="script.js"></script>
-\n</body>
+  </div>
+</body>
 </html>
